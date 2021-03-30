@@ -13,11 +13,11 @@
 + Videos are able to be played 
 + Users are able to interact with the video player
 
-## 4. Genres (04/08/2021, 1 days)
+## 4. Genres (04/08/2021, 1 day)
 + Shows will be categorized by genre
 + Users will be able to view shows that fit the selected genre
 
-## 5. Search (04/09/2021, 1 days)
+## 5. Search (04/09/2021, 1 day)
 + There will be a search bar
 + If selected show is not found, a list of shows that closely match the spelling of the searched show will be returned 
 
