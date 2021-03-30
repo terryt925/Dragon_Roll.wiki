@@ -28,3 +28,13 @@
 
 
 ## 7. Production README (04/12/2021, 0.5 days)
+
+# Bonus (if time permits)
+
+## 8. Comments 
++ Users will be able to comment on selected episodes
++ Comments are able to be updated or removed
+
+## 9. Profile 
++ Users will be able to add information to their profiles
++ Other users are able to view selected users list
