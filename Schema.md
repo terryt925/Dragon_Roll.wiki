@@ -34,9 +34,10 @@
 |   `created_at`  |    datetime   |          not null         |
 |   `updated_at`  |    datetime   |          not null         |
 + index on `category, unique: true`
++ index on `show_id`
 + `show_id` references `Users`
 
-## `MyList`
+## `Lists`
 | __column name__ | __data type__ |               __details__               |
 |:---------------:|:-------------:|:---------------------------------------:|
 |       `id`      |    integer    |          not null, primary key          |
@@ -46,7 +47,8 @@
 |   `updated_at`  |    datetime   |                 not null                |
 + `user_id` references `Users`
 + `show_id` references `Shows`
-+ Note: Both foreign keys have been indexed in their respective tables
++ index on `user_id, unique: true`
++ index on `show_id`
 
 # Bonus (if time permits)
 
@@ -58,6 +60,18 @@
 |    `show_id`    |    integer    | not null, indexed, foreign key |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
++ index on `user_id`
++ index on `show_id`
 + `user_id` references `Users`
 + `show_id` references `Shows`
-+ Note: Both foreign keys have been indexed in their respective tables
+
+## `Profiles`
+| __column name__ | __data type__ |               __details__              |
+|:---------------:|:-------------:|:--------------------------------------:|
+|       `id`      |    integer    |          not null, primary key         |
+|    `user_id`    |    integer    | not null, indexed, unique, foreign_key |
+|    `list_id`    |    integer    | not null, indexed, unique, foreign_key |
+|   `created_at`  |    integer    |                not null                |
+|   `updated_at`  |    integer    |                not null                |
++ `user_id` references `Users`
++ `list_id` references `Lists`
