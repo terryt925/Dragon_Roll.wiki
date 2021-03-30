@@ -46,4 +46,4 @@
 |   `updated_at`  |    datetime   |                 not null                |
 + `user_id` references `Users`
 + `show_id` references `Shows`
-+ Note: Both foreign keys have been index in their respective tables
++ Note: Both foreign keys have been indexed in their respective tables
