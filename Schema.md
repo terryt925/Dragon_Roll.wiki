@@ -47,3 +47,17 @@
 + `user_id` references `Users`
 + `show_id` references `Shows`
 + Note: Both foreign keys have been indexed in their respective tables
+
+# Bonus (if time permits)
+
+## `Comments`
+| __column name__ | __data type__ |           __details__          |
+|:---------------:|:-------------:|:------------------------------:|
+|       `id`      |    integer    |      not null, primary key     |
+|    `user_id`    |    integer    | not null, indexed, foreign key |
+|    `show_id`    |    integer    | not null, indexed, foreign key |
+|   `created_at`  |    datetime   |            not null            |
+|   `updated_at`  |    datetime   |            not null            |
++ `user_id` references `Users`
++ `show_id` references `Shows`
++ Note: Both foreign keys have been indexed in their respective tables
