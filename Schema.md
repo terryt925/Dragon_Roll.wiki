@@ -75,3 +75,5 @@
 |   `updated_at`  |    integer    |                not null                |
 + `user_id` references `Users`
 + `list_id` references `Lists`
++ index on `user_id, unique: true`
++ index on `list_id`
