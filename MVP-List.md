@@ -27,6 +27,7 @@
 + If selected show is not found, a list of shows that closely match the spelling of the searched show will be returned 
 
 ## 7. Production README (04/12/2021, 0.5 days)
++ There will be a production README created
 
 # Bonus (if time permits)
 
