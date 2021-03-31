@@ -13,19 +13,18 @@
 + Videos are able to be played 
 + Users are able to interact with the video player
 
-## 4. Genres (04/08/2021, 1 day)
-+ Shows will be categorized by genre
-+ Users will be able to view shows that fit the selected genre
-
-## 5. Search (04/09/2021, 1 day)
-+ There will be a search bar
-+ If selected show is not found, a list of shows that closely match the spelling of the searched show will be returned 
-
-## 6. My List (04/10/2021, 2 days)
+## 4. My List (04/09/2021, 2 days)
 + Users are able to manage there own watch list
 + Users are able to add, delete, and select a show on their list
 + Shows on the list will be ordered by last viewed.
 
+## 5. Genres (04/11/2021, 1 day)
++ Shows will be categorized by genre
++ Users will be able to view shows that fit the selected genre
+
+## 6. Search (04/12/2021, 1 day)
++ There will be a search bar
++ If selected show is not found, a list of shows that closely match the spelling of the searched show will be returned 
 
 ## 7. Production README (04/12/2021, 0.5 days)
 
