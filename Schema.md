@@ -46,6 +46,7 @@
 + index on `user_id, unique: true`
 + index on `show_id`
 
+## `Anime_genres`
 | __column name__ | __date type__ |           __details__          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
