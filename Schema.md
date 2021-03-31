@@ -46,6 +46,18 @@
 + index on `user_id, unique: true`
 + index on `show_id`
 
+| __column name__ | __date type__ |           __details__          |
+|:---------------:|:-------------:|:------------------------------:|
+|       `id`      |    integer    |      not null, primary key     |
+|    `show_id`    |    integer    | not null, indexed, foreign key |
+|    `genre_id`   |    integer    | not null, indexed, foreign key |
+|   `created_at`  |    datetime   |            not null            |
+|   `updated_at`  |    datetime   |            not null            |
++ index on `show_id`
++ index on `genre_id`
++ `show_id` references `Shows`
++ `genre_id` references `Genres`
+
 # Bonus (if time permits)
 
 ## `Comments`
