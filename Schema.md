@@ -34,7 +34,7 @@
 |   `updated_at`  |    datetime   |          not null         |
 + index on `category, unique: true`
 + index on `show_id`
-+ `show_id` references `Users`
++ `show_id` references `Shows`
 
 ## `Lists`
 | __column name__ | __data type__ |               __details__               |
