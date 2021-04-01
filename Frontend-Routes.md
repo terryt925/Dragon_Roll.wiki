@@ -8,6 +8,7 @@
   + `ShowIndex`
     + `ShowItem`
 + `/users/:userId` 
+  + `ProfileComponent`
   + `list/:listId`
 + `/genres`
   + `/genresIndex`
