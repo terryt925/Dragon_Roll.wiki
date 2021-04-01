@@ -21,5 +21,5 @@
   + `listForm`
 + `/list/listId/new`
   + `/listForm`
-+ `/list
++ `/list`
   + `/listIndex`
