@@ -19,7 +19,7 @@
 + `/list/listId`
   + `/listShow`
 + `/list/listId/edit`
-  + `listForm`
+  + `/listForm`
 + `/list/listId/new`
   + `/listForm`
 + `/list`
