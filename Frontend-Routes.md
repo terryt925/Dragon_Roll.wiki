@@ -14,5 +14,5 @@
   + `/genresIndex`
     + `/genresIndexItem`
 + `/show/showId`
-  + `/showItem`
-    + `/showItems`
+  + `/showItems`
+
