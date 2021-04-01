@@ -9,7 +9,7 @@
     + `ShowItem`
 + `/users/:userId` 
   + `ProfileComponent`
-  + `list/:listId`
+  + `/list/:listId`
     + `listShow`
 + `/genres`
   + `/genresIndex`
