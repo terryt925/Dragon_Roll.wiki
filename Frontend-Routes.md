@@ -12,10 +12,10 @@
   + `/list/:listId`
     + `listShow`
 + `/genres`
-  + `/genresIndex`
-    + `/genresIndexItem`
+  + `genresIndex`
+    + `genresIndexItem`
 + `/show/showId`
-  + `/showShow`
+  + `showShow`
 + `/list/listId`
   + `/listShow`
 + `/list/listId/edit`
