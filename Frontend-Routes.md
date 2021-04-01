@@ -15,4 +15,11 @@
     + `/genresIndexItem`
 + `/show/showId`
   + `/showItems`
-
++ `/list/listId`
+  + `/listShow`
++ `/list/listId/edit`
+  + `listForm`
++ `/list/listId/new`
+  + `/listForm`
++ `/list
+  + `/listIndex`
