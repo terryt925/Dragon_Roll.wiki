@@ -10,11 +10,12 @@
 + `/users/:userId` 
   + `ProfileComponent`
   + `list/:listId`
+    + `listShow`
 + `/genres`
   + `/genresIndex`
     + `/genresIndexItem`
 + `/show/showId`
-  + `/showItems`
+  + `/showShow`
 + `/list/listId`
   + `/listShow`
 + `/list/listId/edit`
