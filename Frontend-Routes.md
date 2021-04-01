@@ -17,10 +17,10 @@
 + `/show/showId`
   + `showShow`
 + `/list/listId`
-  + `/listShow`
+  + `listShow`
 + `/list/listId/edit`
-  + `/listForm`
+  + `listForm`
 + `/list/listId/new`
-  + `/listForm`
+  + `listForm`
 + `/list`
-  + `/listIndex`
+  + `listIndex`
