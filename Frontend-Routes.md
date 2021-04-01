@@ -1,0 +1,17 @@
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/home`
+  + `ShowIndex`
+    + `ShowItem`
++ `/users/:userId` 
+  + `list/:listId`
++ `/genres
+  + `/genresIndex`
+    + `/genresIndexItem`
++ `/show/showId`
+  + `/showItem`
+    + `/showItems`
