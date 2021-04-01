@@ -9,7 +9,7 @@
     + `ShowItem`
 + `/users/:userId` 
   + `list/:listId`
-+ `/genres
++ `/genres`
   + `/genresIndex`
     + `/genresIndexItem`
 + `/show/showId`
