@@ -11,7 +11,7 @@
       2: {
         id: 2,
         username: 'Joe',
-        email: 'jojo123@gmail.com'
+        email: 'jojo123@gmail.com',
         list: [2,3]
       }
     },
