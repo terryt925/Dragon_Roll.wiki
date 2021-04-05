@@ -5,12 +5,14 @@
       1: {
         id: 1,
         username: 'Phil',
-        email: 'iloveanime@gmail.com'
+        email: 'iloveanime@gmail.com',
+        list: [1,2,3]
       }, 
       2: {
         id: 2,
         username: 'Joe',
         email: 'jojo123@gmail.com'
+        list: [2,3]
       }
     },
     shows: {
@@ -52,56 +54,6 @@
         category: 'Horror'
       }
     },
-    Lists: {
-      1: {
-        id: 1,
-        user_id: 2,
-        show_id: 3
-      },
-      2: {
-        id: 2,
-        user_id: 2,
-        show_id: 1
-      },
-      3: {
-        id: 3,
-        user_id: 1,
-        show_id: 2
-      }
-    },
-    Show_genres: {
-      1: {
-        id: 1,
-        show_id: 1,
-        genre_id: 2
-      },
-      2: {
-        id: 2,
-        show_id: 1,
-        genre_id: 3
-      },
-      3: {
-        id: 3,
-        show_id: 2,
-        genre_id: 2
-      },
-      4: {
-        id: 4,
-        show_id: 2,
-        genre_id: 1
-      },
-      5: {
-        id: 5,
-        show_id: 2,
-        genre_id: 3
-      },
-      6: {
-        id: 6,
-        show_id: 3,
-        genre_id: 2
-      }
-    }
-  },
   ui: {
     loading: true/false,
     darkmode: true/false
