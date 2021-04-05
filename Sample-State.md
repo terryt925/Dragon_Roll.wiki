@@ -6,13 +6,13 @@
         id: 1,
         username: 'Phil',
         email: 'iloveanime@gmail.com',
-        list: [1,2,3]
+        bookmarks: [1,2,3]
       }, 
       2: {
         id: 2,
         username: 'Joe',
         email: 'jojo123@gmail.com',
-        list: [2,3]
+        bookmarks: [2,3]
       }
     },
     shows: {
