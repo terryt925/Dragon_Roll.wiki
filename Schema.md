@@ -6,7 +6,6 @@
 |        `id`       |    integer    |   not null, primary key   |
 |     `username`    |    string     | not null, indexed, unique |
 |      `email`      |     string    | not null, indexed, unique |
-|      `list`       |     array     |      indexed, unique      |
 | `password_digest` |     string    |          not null         |
 |  `session_token`  |     string    | not null, indexed, unique |
 |    `created_at`   |    datetime   |          not null         |
@@ -21,7 +20,6 @@
 |:---------------:|:-------------:|:-------------------------:|
 |       `id`      |    integer    |   not null, primary key   |
 |     `title`     |     string    | not null, indexed, unique |
-|     `genres`    |     array     |     not null, indexed     |
 |    `synopsis`   |      text     |          not null         |
 |   `created_at`  |    datetime   |          not null         |
 |   `updated_at`  |    datetime   |          not null         |
@@ -37,7 +35,7 @@
 |   `updated_at`  |    datetime   |          not null         |
 + index on `category, unique: true`
 
-## `Lists`
+## `Bookmarks`
 | __column name__ | __data type__ |               __details__               |
 |:---------------:|:-------------:|:---------------------------------------:|
 |       `id`      |    integer    |          not null, primary key          |
