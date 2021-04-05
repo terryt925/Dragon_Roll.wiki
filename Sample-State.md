@@ -20,19 +20,19 @@
         id: 1,
         title: 'Black Clover',
         synopsis: "Black Clover is set in a world where people who inhabit it have magical powers. A young man named Asta is born without any magic power, but against all odds, he was given a grimoire. Now that young man is on his journey to become the Wizard King.",
-        genres: [2]
+        genreIds: [2]
       },
       2: {
         id: 2,
         title: 'One Piece',
         synopsis: "Gol D Roger was the most powerful man alive. When he was excecuted, he let the world know that he buried everything he has in one place, known as One Piece. Pirates from all around the world set sail looking for the treasure that will turn the world upside down. Luffy, a young man, starts his journey to become the pirate king and obtain the greatest treasure in the world, the One Piece.",
-        genres: [2, 3]
+        genreIds: [2, 3]
       },
       3: {
         id: 3,
         title: 'Dragon Ball Z',
         synopsis: "Goku is a young man obsessed with fighting the strongest around. Goku and his friends aim to test their skills at the renowned, World Tournament. What they didn't know was how they would be fighting to keep the world from being destroyed.",
-        genres: [2]
+        genresIds: [2]
       }
     },
     Genres: {
