@@ -15,7 +15,7 @@
 + index on `session_token, unique: true`
 + index on `list`
 
-## `Shows`
+## `Animes`
 | __column name__ | __data type__ |        __details__        |
 |:---------------:|:-------------:|:-------------------------:|
 |       `id`      |    integer    |   not null, primary key   |
@@ -39,25 +39,25 @@
 |:---------------:|:-------------:|:---------------------------------------:|
 |       `id`      |    integer    |          not null, primary key          |
 |    `user_id`    |    integer    | not null, indexed, unique, foreign key  |
-|    `show_id`    |    integer    |      not null, indexed, foreign key     |
+|    `anime_id`   |    integer    |      not null, indexed, foreign key     |
 |   `created_at`  |    datetime   |                 not null                |
 |   `updated_at`  |    datetime   |                 not null                |
 + `user_id` references `Users`
-+ `show_id` references `Shows`
++ `anime_id` references `Animes`
 + index on `user_id, unique: true`
-+ index on `show_id`
++ index on `anime_id`
 
-## `Show_genres`
+## `Anime_genres`
 | __column name__ | __date type__ |           __details__          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
-|    `show_id`    |    integer    | not null, indexed, foreign key |
+|    `anime_id`   |    integer    | not null, indexed, foreign key |
 |    `genre_id`   |    integer    | not null, indexed, foreign key |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
-+ index on `show_id`
++ index on `anime_id`
 + index on `genre_id`
-+ `show_id` references `Shows`
++ `anime_id` references `Animes`
 + `genre_id` references `Genres`
 
 # Bonus (if time permits)
@@ -67,13 +67,13 @@
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
 |    `user_id`    |    integer    | not null, indexed, foreign key |
-|    `show_id`    |    integer    | not null, indexed, foreign key |
+|    `anime_id`   |    integer    | not null, indexed, foreign key |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 + index on `user_id`
-+ index on `show_id`
++ index on `anime_id`
 + `user_id` references `Users`
-+ `show_id` references `Shows`
++ `anime_id` references `Animes`
 
 ## `Profiles`
 | __column name__ | __data type__ |               __details__              |
