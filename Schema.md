@@ -24,7 +24,6 @@
 |   `created_at`  |    datetime   |          not null         |
 |   `updated_at`  |    datetime   |          not null         |
 + index on `title, unique: true`
-+ index on `genres`
 
 ## `Genres`
 | __column name__ | __date type__ |        __details__        |
