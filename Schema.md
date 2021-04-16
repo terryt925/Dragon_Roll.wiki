@@ -28,7 +28,7 @@
 | ––column name__ | __data type__ |           __details__          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
-|     `title`     |     string    |    not null, indexed, unique   |
+|     `title`     |     string    |        not null, indexed       |
 |    `anime_id`   |    integer    | not null, indexed, foreign key |
 |   `video_link`  |     string    |    not null, indexed, unique   |
 |   `created_at`  |    datetime   |            not null            |
