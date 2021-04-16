@@ -35,6 +35,14 @@
         genresIds: [2]
       }
     },
+    episodes: {
+      1: {
+        id: 1,
+        title: 'Episode 1",
+        anime_id: 1,
+        video_link: https://www.youtube.com/embed/lXCWb-hkJp4
+      }
+    },
     Genres: {
       1: {
         id: 1,
