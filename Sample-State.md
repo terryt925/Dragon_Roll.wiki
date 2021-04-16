@@ -15,7 +15,7 @@
         bookmarks: [2,3]
       }
     },
-    shows: {
+    animes: {
       1: {
         id: 1,
         title: 'Black Clover',
