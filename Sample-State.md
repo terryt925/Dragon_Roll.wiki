@@ -43,7 +43,7 @@
         video_link: https://www.youtube.com/embed/lXCWb-hkJp4
       }
     },
-    Genres: {
+    genres: {
       1: {
         id: 1,
         category: 'Mystery'
