@@ -47,7 +47,7 @@
 |   `updated_at`  |    datetime   |          not null         |
 + index on `category, unique: true`
 
-## `Bookmarks`
+## `Queue`
 | __column name__ | __data type__ |               __details__               |
 |:---------------:|:-------------:|:---------------------------------------:|
 |       `id`      |    integer    |          not null, primary key          |
